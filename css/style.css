@@ -1,0 +1,33 @@
+
+     
+            .header{
+                display:flex;
+                background-color: brown;
+                color:azure;
+                justify-content: center;
+            }
+            .nav{
+                display:grid;
+                background-color: orange;
+                color:azure;
+                align-items: center;
+                justify-content: center;
+                font-weight: bolder;
+            }
+             .main{
+                display:grid;
+                background-color: rgb(183,234,28);
+                color: rgb(21,42,42);
+            }
+            .footer{
+                display:grid;
+                background-color: rgb(153, 139, 114);
+                color:azure;
+                align-items: center;
+                position:fixed;
+                justify-content: center;
+                bottom: 0;
+            }
+
+        
+    
